@@ -1,0 +1,1 @@
+A wiki desse projeto contendo a documentação, processo de desenvolvimento e outros arquivos está disponível no repositório [Linguagem Simples Backend](https://github.com/labhackercd/linguagem-simples-backend)
